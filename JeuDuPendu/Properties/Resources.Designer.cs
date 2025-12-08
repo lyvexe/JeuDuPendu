@@ -73,6 +73,16 @@ namespace JeuDuPendu.Properties {
         /// <summary>
         ///   Recherche une ressource localisée de type System.Drawing.Bitmap.
         /// </summary>
+        internal static System.Drawing.Bitmap pic_exit {
+            get {
+                object obj = ResourceManager.GetObject("pic_exit", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   Recherche une ressource localisée de type System.Drawing.Bitmap.
+        /// </summary>
         internal static System.Drawing.Bitmap pic_Start {
             get {
                 object obj = ResourceManager.GetObject("pic_Start", resourceCulture);

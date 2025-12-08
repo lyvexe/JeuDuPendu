@@ -9,3 +9,14 @@ E:\B1_2\JeuDuPendu\JeuDuPendu\obj\Debug\JeuDuPendu.csproj.CoreCompileInputs.cach
 E:\B1_2\JeuDuPendu\JeuDuPendu\obj\Debug\JeuDuPendu.exe
 E:\B1_2\JeuDuPendu\JeuDuPendu\obj\Debug\JeuDuPendu.pdb
 E:\B1_2\JeuDuPendu\JeuDuPendu\obj\Debug\JeuDuPendu.Jeu_Du_Pendu.resources
+E:\h\PenduJeu\JeuDuPendu\JeuDuPendu\bin\Debug\JeuDuPendu.exe.config
+E:\h\PenduJeu\JeuDuPendu\JeuDuPendu\bin\Debug\JeuDuPendu.exe
+E:\h\PenduJeu\JeuDuPendu\JeuDuPendu\bin\Debug\JeuDuPendu.pdb
+E:\h\PenduJeu\JeuDuPendu\JeuDuPendu\obj\Debug\JeuDuPendu.csproj.AssemblyReference.cache
+E:\h\PenduJeu\JeuDuPendu\JeuDuPendu\obj\Debug\JeuDuPendu.csproj.SuggestedBindingRedirects.cache
+E:\h\PenduJeu\JeuDuPendu\JeuDuPendu\obj\Debug\JeuDuPendu.Jeu_Du_Pendu.resources
+E:\h\PenduJeu\JeuDuPendu\JeuDuPendu\obj\Debug\JeuDuPendu.Properties.Resources.resources
+E:\h\PenduJeu\JeuDuPendu\JeuDuPendu\obj\Debug\JeuDuPendu.csproj.GenerateResource.cache
+E:\h\PenduJeu\JeuDuPendu\JeuDuPendu\obj\Debug\JeuDuPendu.csproj.CoreCompileInputs.cache
+E:\h\PenduJeu\JeuDuPendu\JeuDuPendu\obj\Debug\JeuDuPendu.exe
+E:\h\PenduJeu\JeuDuPendu\JeuDuPendu\obj\Debug\JeuDuPendu.pdb

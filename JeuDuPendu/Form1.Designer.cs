@@ -29,85 +29,110 @@
         private void InitializeComponent()
         {
             this.cboLettre = new System.Windows.Forms.ComboBox();
-            this.picStart = new System.Windows.Forms.PictureBox();
-            this.picRestart = new System.Windows.Forms.PictureBox();
-            this.picPendu = new System.Windows.Forms.PictureBox();
             this.lblLettreFausse = new System.Windows.Forms.Label();
-            this.textBox1 = new System.Windows.Forms.TextBox();
-            ((System.ComponentModel.ISupportInitialize)(this.picStart)).BeginInit();
-            ((System.ComponentModel.ISupportInitialize)(this.picRestart)).BeginInit();
+            this.txtMot = new System.Windows.Forms.TextBox();
+            this.btnExit = new System.Windows.Forms.Button();
+            this.btnRestart = new System.Windows.Forms.Button();
+            this.btnStart = new System.Windows.Forms.Button();
+            this.picPendu = new System.Windows.Forms.PictureBox();
+            this.grbLettres = new System.Windows.Forms.GroupBox();
             ((System.ComponentModel.ISupportInitialize)(this.picPendu)).BeginInit();
+            this.grbLettres.SuspendLayout();
             this.SuspendLayout();
             // 
             // cboLettre
             // 
             this.cboLettre.FormattingEnabled = true;
-            this.cboLettre.Location = new System.Drawing.Point(308, 370);
+            this.cboLettre.Location = new System.Drawing.Point(264, 68);
             this.cboLettre.Name = "cboLettre";
             this.cboLettre.Size = new System.Drawing.Size(187, 21);
             this.cboLettre.TabIndex = 0;
             // 
-            // picStart
+            // lblLettreFausse
             // 
-            this.picStart.Image = global::JeuDuPendu.Properties.Resources.pic_Start;
-            this.picStart.Location = new System.Drawing.Point(619, 302);
-            this.picStart.Name = "picStart";
-            this.picStart.Size = new System.Drawing.Size(120, 39);
-            this.picStart.SizeMode = System.Windows.Forms.PictureBoxSizeMode.StretchImage;
-            this.picStart.TabIndex = 4;
-            this.picStart.TabStop = false;
+            this.lblLettreFausse.AutoSize = true;
+            this.lblLettreFausse.Location = new System.Drawing.Point(6, 16);
+            this.lblLettreFausse.Name = "lblLettreFausse";
+            this.lblLettreFausse.Size = new System.Drawing.Size(71, 13);
+            this.lblLettreFausse.TabIndex = 5;
+            this.lblLettreFausse.Text = "Lettre Fausse";
             // 
-            // picRestart
+            // txtMot
             // 
-            this.picRestart.Image = global::JeuDuPendu.Properties.Resources.playagain;
-            this.picRestart.Location = new System.Drawing.Point(833, 12);
-            this.picRestart.Name = "picRestart";
-            this.picRestart.Size = new System.Drawing.Size(47, 46);
-            this.picRestart.TabIndex = 3;
-            this.picRestart.TabStop = false;
+            this.txtMot.Location = new System.Drawing.Point(536, 276);
+            this.txtMot.Name = "txtMot";
+            this.txtMot.Size = new System.Drawing.Size(297, 20);
+            this.txtMot.TabIndex = 6;
+            this.txtMot.KeyPress += new System.Windows.Forms.KeyPressEventHandler(this.txtMot_KeyPress);
+            // 
+            // btnExit
+            // 
+            this.btnExit.BackgroundImage = global::JeuDuPendu.Properties.Resources.pic_exit;
+            this.btnExit.BackgroundImageLayout = System.Windows.Forms.ImageLayout.Stretch;
+            this.btnExit.Location = new System.Drawing.Point(697, -1);
+            this.btnExit.Name = "btnExit";
+            this.btnExit.Size = new System.Drawing.Size(136, 58);
+            this.btnExit.TabIndex = 9;
+            this.btnExit.UseVisualStyleBackColor = true;
+            this.btnExit.Click += new System.EventHandler(this.btnExit_Click);
+            // 
+            // btnRestart
+            // 
+            this.btnRestart.BackgroundImage = global::JeuDuPendu.Properties.Resources.playagain;
+            this.btnRestart.BackgroundImageLayout = System.Windows.Forms.ImageLayout.Stretch;
+            this.btnRestart.Location = new System.Drawing.Point(829, -1);
+            this.btnRestart.Name = "btnRestart";
+            this.btnRestart.Size = new System.Drawing.Size(75, 58);
+            this.btnRestart.TabIndex = 8;
+            this.btnRestart.UseVisualStyleBackColor = true;
+            // 
+            // btnStart
+            // 
+            this.btnStart.BackgroundImage = global::JeuDuPendu.Properties.Resources.pic_Start;
+            this.btnStart.BackgroundImageLayout = System.Windows.Forms.ImageLayout.Stretch;
+            this.btnStart.Location = new System.Drawing.Point(563, 302);
+            this.btnStart.Name = "btnStart";
+            this.btnStart.Size = new System.Drawing.Size(241, 89);
+            this.btnStart.TabIndex = 7;
+            this.btnStart.UseVisualStyleBackColor = true;
             // 
             // picPendu
             // 
             this.picPendu.Image = global::JeuDuPendu.Properties.Resources.pendu9;
-            this.picPendu.Location = new System.Drawing.Point(198, 33);
+            this.picPendu.Location = new System.Drawing.Point(198, 30);
             this.picPendu.Name = "picPendu";
             this.picPendu.Size = new System.Drawing.Size(297, 266);
             this.picPendu.SizeMode = System.Windows.Forms.PictureBoxSizeMode.StretchImage;
             this.picPendu.TabIndex = 2;
             this.picPendu.TabStop = false;
             // 
-            // lblLettreFausse
+            // grbLettres
             // 
-            this.lblLettreFausse.AutoSize = true;
-            this.lblLettreFausse.Location = new System.Drawing.Point(52, 370);
-            this.lblLettreFausse.Name = "lblLettreFausse";
-            this.lblLettreFausse.Size = new System.Drawing.Size(71, 13);
-            this.lblLettreFausse.TabIndex = 5;
-            this.lblLettreFausse.Text = "Lettre Fausse";
-            // 
-            // textBox1
-            // 
-            this.textBox1.Location = new System.Drawing.Point(536, 276);
-            this.textBox1.Name = "textBox1";
-            this.textBox1.Size = new System.Drawing.Size(297, 20);
-            this.textBox1.TabIndex = 6;
+            this.grbLettres.Controls.Add(this.cboLettre);
+            this.grbLettres.Controls.Add(this.lblLettreFausse);
+            this.grbLettres.Location = new System.Drawing.Point(12, 302);
+            this.grbLettres.Name = "grbLettres";
+            this.grbLettres.Size = new System.Drawing.Size(483, 130);
+            this.grbLettres.TabIndex = 10;
+            this.grbLettres.TabStop = false;
             // 
             // Jeu_Du_Pendu
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.ClientSize = new System.Drawing.Size(904, 513);
-            this.Controls.Add(this.textBox1);
-            this.Controls.Add(this.lblLettreFausse);
-            this.Controls.Add(this.picStart);
-            this.Controls.Add(this.picRestart);
+            this.Controls.Add(this.grbLettres);
+            this.Controls.Add(this.btnExit);
+            this.Controls.Add(this.btnRestart);
+            this.Controls.Add(this.btnStart);
+            this.Controls.Add(this.txtMot);
             this.Controls.Add(this.picPendu);
-            this.Controls.Add(this.cboLettre);
             this.Name = "Jeu_Du_Pendu";
             this.Text = "Jeu_Du_Pendu";
-            ((System.ComponentModel.ISupportInitialize)(this.picStart)).EndInit();
-            ((System.ComponentModel.ISupportInitialize)(this.picRestart)).EndInit();
+            this.FormClosing += new System.Windows.Forms.FormClosingEventHandler(this.frmPendu_Closing);
             ((System.ComponentModel.ISupportInitialize)(this.picPendu)).EndInit();
+            this.grbLettres.ResumeLayout(false);
+            this.grbLettres.PerformLayout();
             this.ResumeLayout(false);
             this.PerformLayout();
 
@@ -117,10 +142,12 @@
 
         private System.Windows.Forms.ComboBox cboLettre;
         private System.Windows.Forms.PictureBox picPendu;
-        private System.Windows.Forms.PictureBox picRestart;
-        private System.Windows.Forms.PictureBox picStart;
         private System.Windows.Forms.Label lblLettreFausse;
-        private System.Windows.Forms.TextBox textBox1;
+        private System.Windows.Forms.TextBox txtMot;
+        private System.Windows.Forms.Button btnStart;
+        private System.Windows.Forms.Button btnRestart;
+        private System.Windows.Forms.Button btnExit;
+        private System.Windows.Forms.GroupBox grbLettres;
     }
 }
 
